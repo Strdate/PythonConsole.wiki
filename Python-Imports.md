@@ -8,11 +8,10 @@ You can import your own .py files that are located in these folders:
 Contents of `C:\Program Files (x86)\Steam\steamapps\common\Cities_Skylines\SkylinesRemotePython\imports\my_own_import.py`:
 ```
 def abc():
-  # Something
   return 11
 ```
 
-Your script:
+Your in-game script:
 ```
 from my_own_script import abc
 
