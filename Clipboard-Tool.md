@@ -1,4 +1,4 @@
-You can activate the clipboard tool by hitting `ALT+A`. The shortcut can be changed in mod options. With clipboard tool you can select game objects, which you can then access in your python scripts. The tool also shows some basic information about the object (id, position, asset...) You can select these objects:
+You can activate the clipboard tool by hitting `ALT+A`. The shortcut can be changed in mod options. With clipboard tool you can select game objects, which you can then access in your python scripts. The tool also shows some basic information about the object (id, position, asset...). You can select these objects:
 
 * Buildings
 * Props
