@@ -65,7 +65,7 @@ Consider the graph below, in which the curvature of a corner is plotted. First w
 
 Constructing clothoids (or other transition curves for that matter) by hand is a bit tricky since it requires a lot of calculations to be made. It's a lot more convenient to let a script do all the calculations for you, which is why I decided to create the CurveBuilder. Let's see what happens with our road when we build new curves with this script:
 
-![](https://www.gtplanet.net/forum/media/continuous_curvature.72510/full0)
+![](https://www.gtplanet.net/forum/media/continuous_curvature.72510/full)
 
 At first glance it doesn't look very different from the previous version of the road, where we just had circular curve segments. If you look carefully though you should be able to see that the road does appear to be smoother and that it's really hard to pinpoint where a straight ends and a curve begins. Looking at the plotted curvature we can see that it's now continuous. The differences are easier to notice if we take a closer look on a curve, in this case an S-curve:
 
