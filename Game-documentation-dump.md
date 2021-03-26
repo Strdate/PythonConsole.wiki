@@ -57,6 +57,26 @@ prefab_name: String - Prefab name - eg. 'Elementary School'
 
 
 ====
+Help (NaturalResourceCell)
+====
+
+Information about natural resources on current map position
+
+Methods:
+refresh() - Reloads cached values from the game
+
+Properties:
+fertility: Byte - 0-256
+forest: Byte - 0-256
+natural_resources_cell_id: Int32 - Internal cell id
+oil: Byte - 0-256
+ore: Int32 - 0-256
+pollution: Byte - 0-256
+water: Byte - 0-256
+
+
+
+====
 Help (NetPrefab)
 ====
 
@@ -111,8 +131,11 @@ path_to(IPositionable endNode, IPositionable middle_pos): PathBuilder - Creates 
 path_to(IPositionable endNode, Vector start_dir, Vector end_dir): PathBuilder - Creates multiple segments to the given position
 
 Properties:
+first_node: Node - Start of the road
 last_node: Node - Current end of the road
+last_segments: IList`1 - Returns list of the last batch of segments built with path_to function
 options: NetOptions (get/set) - Road type, elevation etc.
+segments: IList`1 - Returns list of all segments built with this PathBuilder
 
 
 
@@ -126,6 +149,8 @@ Methods:
 static .ctor(Vector vector) - Creates new point from the vector
 
 Properties:
+position: Vector - Position (Y is height)
+resources: NaturalResourceCell - Returns natural resources and pollution at the point
 type: String - Object type
 
 
