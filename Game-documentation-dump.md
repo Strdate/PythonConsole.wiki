@@ -60,18 +60,25 @@ prefab_name: String - Prefab name - eg. 'Elementary School'
 Help (NaturalResourceCell)
 ====
 
-Information about natural resources on current map position
+Information about natural resources on current map position. Resources are saved in discrete square grid (64*64 cells per tile). If you modify the cells, game must be unpaused so the changes take effect
 
 Methods:
+static .ctor(Int32 rowID, Int32 columnID) - Retrieves resource cell from internal coorinates
+static .ctor(Vector pos) - Retrieves resource cell from vector
+static column_id_from_vector(Vector pos): Int32 - Returns column ID of the natural resources coordinate system
 refresh() - Reloads cached values from the game
+static row_id_from_vector(Vector pos): Int32 - Returns row ID of the natural resources coordinate system
 
 Properties:
-fertility: Byte - 0-256
+default_position: Vector - Default position of the resource cell
+fertility: Byte (get/set) - 0-256
 forest: Byte - 0-256
 natural_resources_cell_id: Int32 - Internal cell id
-oil: Byte - 0-256
-ore: Int32 - 0-256
-pollution: Byte - 0-256
+natural_resources_column_id: Int32 - Internal column id
+natural_resources_row_id: Int32 - Internal row id
+oil: Byte (get/set) - 0-256
+ore: Byte (get/set) - 0-256
+pollution: Byte (get/set) - 0-256
 water: Byte - 0-256
 
 
