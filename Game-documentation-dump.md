@@ -1,5 +1,17 @@
 ```
 ====
+Help (EngineAPI)
+====
+
+Contains a set of functions to control the python engine
+
+
+Properties:
+async_mode: Boolean (get/set) - If enabled, performance of some methods will be significantly improved. These methods include: create_prop, create_tree, and other create_* methods, draw_circle, draw_vector and possibly more. In return, these methods will always return either null or default object marked as deleted. Exceptions will be ignored and warning will be printed in the output. Usage case is eg. planting trees in bulk
+
+
+
+====
 Help (GameAPI)
 ====
 
