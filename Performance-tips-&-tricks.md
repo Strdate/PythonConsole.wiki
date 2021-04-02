@@ -22,3 +22,5 @@ Async mode settings persist over multiple script runs.
 ## Synchronous script execution
 
 If synchronous script execution is enabled, the simulation freezes when the script is running. The benefit is that the script finishes around 3x faster.
+
+You can turn this setting on end of in mod options.
