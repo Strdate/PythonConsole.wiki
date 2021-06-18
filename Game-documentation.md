@@ -41,6 +41,14 @@ Contains basic set of functions for interaction with Cities:Skylines
 * `game.surface_level(IPositionable pos)`: `Single` - Returns terrain height inlucing water level at a given point
 * `game.terrain_height(IPositionable pos)`: `Single` - Returns terrain height at a given point (height is Y coord)
 
+#### Properties:
+
+* `game.buildings`: [`CitiesObjectEnumerable`2`](#Class-CitiesObjectEnumerable`2) - Returns building iterator (can be used only in for loop)
+* `game.nodes`: [`CitiesObjectEnumerable`2`](#Class-CitiesObjectEnumerable`2) - Returns node iterator (can be used only in for loop)
+* `game.props`: [`CitiesObjectEnumerable`2`](#Class-CitiesObjectEnumerable`2) - Returns prop iterator (can be used only in for loop)
+* `game.segments`: [`CitiesObjectEnumerable`2`](#Class-CitiesObjectEnumerable`2) - Returns segment iterator (can be used only in for loop)
+* `game.trees`: [`CitiesObjectEnumerable`2`](#Class-CitiesObjectEnumerable`2) - Returns tree iterator (can be used only in for loop)
+
 
 ## Class Building
 
