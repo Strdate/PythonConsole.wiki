@@ -2,7 +2,7 @@ If your python code is running too slow for your purposes (for example when you'
 
 ## Async mode
 
-When you enable async mode, all `create_*` methods will run much faster **(over 30x)**. As a side effect, these methods won't return any value and if exception is thrown, it is logged in console and ignored.
+When you enable async mode, all `create_*` methods will run much faster **(over 30x)**. As a side effect, these methods won't be evaluated in real time. if exception is thrown, it is logged in console and ignored.
 
 This code example plants 100 trees in a row from starting clipboard point:
 
